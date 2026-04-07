@@ -5,8 +5,6 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import {
   FolderOpen,
-  MessageSquare,
-  Globe,
   Plus,
   ArrowRight,
   Clock,
@@ -16,11 +14,10 @@ import {
   CheckCircle2,
   AlertCircle,
   ChevronRight,
-  GraduationCap,
   FileText,
   Activity,
+  Settings,
   Zap,
-  Brain,
 } from "lucide-react";
 import { Button, Card, Badge, Progress, EmptyState, Skeleton } from "@/components/ui";
 import { StatCard } from "@/components/ui";
@@ -47,28 +44,20 @@ const quickActions: QuickAction[] = [
     color: "from-primary-500/20 to-accent-cyan/20",
   },
   {
-    id: "chat",
-    label: "AI Chat",
-    description: "Ask questions about docs",
-    icon: MessageSquare,
-    href: "/dashboard/chat",
-    color: "from-violet-500/20 to-purple-500/20",
+    id: "collections",
+    label: "Collections",
+    description: "Open learning workspaces",
+    icon: FolderOpen,
+    href: "/dashboard/collections",
+    color: "from-cyan-500/20 to-emerald-500/20",
   },
   {
-    id: "learning",
-    label: "Learning Paths",
-    description: "Generate study roadmaps",
-    icon: GraduationCap,
-    href: "/dashboard/learning-path",
-    color: "from-amber-500/20 to-orange-500/20",
-  },
-  {
-    id: "quizzes",
-    label: "Quizzes",
-    description: "Practice with MCQs",
-    icon: Brain,
-    href: "/dashboard/quizzes",
-    color: "from-emerald-500/20 to-teal-500/20",
+    id: "settings",
+    label: "Settings",
+    description: "Customize your experience",
+    icon: Settings,
+    href: "/dashboard/settings",
+    color: "from-indigo-500/20 to-violet-500/20",
   },
 ];
 
